@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { ArrowLeft, ArrowRight, Bell, Ban, Flag, PhoneIncoming, MessageSquareText, Search, Sparkles, Users, Heart, ShieldCheck } from 'lucide-react'
 import Modal from './Modal'
 import StatusBadge from './StatusBadge'
-import { LogoMark, Wordmark } from './Logo'
+import { LogoMark } from './Logo'
 import { TRIAL_DAYS } from '../data/plans'
 
 function Frame({ children }) {
@@ -16,8 +16,7 @@ const STEPS = [
     art: (
       <Frame>
         <div className="flex flex-col items-center gap-3">
-          <LogoMark className="size-16" />
-          <Wordmark className="h-7 w-auto" />
+          <LogoMark className="h-28 w-auto" />
         </div>
       </Frame>
     ),
